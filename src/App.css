@@ -1,9 +1,3 @@
-/* =======================================================
-   PALET WARNA:
-   Kuning Emas: #fcbe04
-   Hijau Tua:   #03301e
-   Putih:       #ffffff
-   ======================================================= */
 :root {
   --green-dark: #03301e;
   --green-deep: #022215;
@@ -45,9 +39,7 @@ html, body, #root {
   overflow-x: hidden;
 }
 
-/* =======================================================
-   1. HERO SECTION (100VH FULL SCREEN LAPTOP)
-   ======================================================= */
+/* 1. HERO SECTION (100VH FULL SCREEN LAPTOP) */
 .hero-screen {
   width: 100%;
   height: 100vh;
@@ -292,9 +284,7 @@ html, body, #root {
   opacity: 0.3;
 }
 
-/* =======================================================
-   2. ABOUT ME SECTION
-   ======================================================= */
+/* 2. ABOUT ME SECTION */
 .section-about-cream {
   background-color: var(--bg-subtle);
   padding: 100px 5vw;
@@ -360,9 +350,7 @@ html, body, #root {
   background-color: var(--green-deep);
 }
 
-/* =======================================================
-   3. SERVICES & SKILLS (DARK GREEN BACKGROUND)
-   ======================================================= */
+/*  3. SERVICES & SKILLS (DARK GREEN BACKGROUND) */
 .section-services-dark {
   background-color: var(--green-dark);
   color: #ffffff;
@@ -466,9 +454,7 @@ html, body, #root {
   background-color: var(--yellow-hover);
 }
 
-/* =======================================================
-   4. PROJECTS SHOWCASE (COMPACT & CLEAN)
-   ======================================================= */
+/* 4. PROJECTS SHOWCASE (COMPACT & CLEAN) */
 .section-projects-cream {
   background-color: var(--bg-white);
   padding: 80px 5vw;
@@ -620,9 +606,7 @@ html, body, #root {
   color: var(--yellow-hover);
 }
 
-/* =======================================================
-   5. JOURNEY / EDUCATION (COMPACT CARD LAYOUT)
-   ======================================================= */
+/* 5. JOURNEY / EDUCATION (COMPACT CARD LAYOUT) */
 .section-journey-cream {
   background-color: var(--bg-subtle);
   padding: 90px 5vw;
@@ -679,9 +663,8 @@ html, body, #root {
   margin-bottom: 0;
 }
 
-/* =======================================================
-   6. COMPACT & CLEAN FOOTER (DARK GREEN)
-   ======================================================= */
+/* 
+   6. COMPACT & CLEAN FOOTER (DARK GREEN) */
 .site-compact-footer {
   background-color: var(--green-dark);
   color: #ffffff;
@@ -772,9 +755,7 @@ html, body, #root {
   }
 }
 
-/* =======================================================
-   RESPONSIVENESS (FALLBACK)
-   ======================================================= */
+/* RESPONSIVENESS (FALLBACK) */
 @media (max-width: 1024px) {
   .hero-screen {
     height: auto;
@@ -824,13 +805,13 @@ html, body, #root {
   align-items: center;
   justify-content: center;
   box-shadow: 0 16px 36px rgba(3, 48, 30, 0.18);
-  overflow: hidden; /* Memastikan foto terpotong rapi mengikuti bentuk lingkaran/kapsul */
+  overflow: hidden;
 }
 
 .portrait-photo {
   width: 100%;
   height: 100%;
-  object-fit: cover; /* Agar foto pas proporsional dan tidak gepeng */
+  object-fit: cover; 
   object-position: center top;
 }
 
@@ -848,5 +829,5 @@ html, body, #root {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  color: var(--yellow-accent); /* Menghasilkan warna kuning emas */
+  color: var(--yellow-accent);
 }

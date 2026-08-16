@@ -5,9 +5,7 @@ import profileImg from './assets/foto-profil.jpg';
 export default function App() {
   const [activeFilter, setActiveFilter] = useState('Semua');
 
-  // ==========================================
   // 1. DATA PRIBADI & HERO
-  // ==========================================
   const profile = {
     name: "Salsabila",
     role: "Informatics Student | Data Analyst Enthusiast | Community Volunteer",
@@ -20,9 +18,7 @@ export default function App() {
     linkedin: "https://linkedin.com/in/slsbilaa"
   };
 
-  // ==========================================
   // 2. DATA ABOUT & STATISTIK
-  // ==========================================
   const about = {
     title: "About Me",
     desc: "Mahasiswa Informatika Universitas Jember yang aktif dalam proyek akademik, organisasi, dan kegiatan volunteer. Memiliki kemampuan dalam kolaborasi tim, komunikasi, manajemen waktu, serta pemecahan masalah secara analitis. Terbiasa beradaptasi dengan lingkungan baru dan memiliki semangat belajar tinggi untuk mengembangkan kompetensi teknis maupun profesional.",
@@ -34,9 +30,7 @@ export default function App() {
     ]
   };
 
-  // ==========================================
   // 3. SKILLS, TOOLS & COMMUNITIES
-  // ==========================================
   const skillCategories = [
     {
       title: "Programming & Frameworks",
@@ -63,10 +57,8 @@ export default function App() {
       desc: "Edukasi & Literasi Sekolah, Volunteer Lingkungan & Aksi Sosial Nyata",
     }
   ];
-
-  // ==========================================
+  
   // 4. DATA PROYEK TEKNIS
-  // ==========================================
   const projects = [
     {
       id: "01",
@@ -97,9 +89,7 @@ export default function App() {
     }
   ];
 
-  // ==========================================
   // 5. DATA PENGALAMAN
-  // ==========================================
   const experiences = [
     {
       period: "2024 - 2026",
@@ -143,9 +133,7 @@ export default function App() {
     }
   ];
 
-  // ==========================================
   // 6. RIWAYAT PENDIDIKAN & SERTIFIKASI
-  // ==========================================
   const educations = [
     {
       period: "2024 - Sekarang",
@@ -165,7 +153,6 @@ export default function App() {
 
   return (
     <div className="portfolio-body">
-      {/* ================= SECTION 1: HERO ================= */}
       <section className="hero-screen">
         <header className="hero-navbar">
           <div className="nav-logo">
@@ -229,7 +216,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* ================= SECTION 2: ABOUT ME ================= */}
       <section id="about" className="section-about-cream">
         <div className="section-content-centered">
           <h2 className="section-main-heading">{about.title}</h2>
@@ -250,7 +236,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* ================= SECTION 3: SERVICES & SKILLS ================= */}
       <section id="services" className="section-services-dark">
         <div className="section-inner-wide">
           <h2 className="section-dark-heading">Skills & Communities</h2>
@@ -267,7 +252,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* ================= SECTION 4: PROJECTS SHOWCASE ================= */}
       <section id="projects" className="section-projects-cream">
         <div className="section-inner-wide">
           <h2 className="section-main-heading">Featured Technical Projects</h2>
@@ -318,7 +302,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* ================= SECTION 5: EXPERIENCE & VOLUNTEER ================= */}
       <section id="experience" className="section-journey-cream">
         <div className="section-inner-wide">
           <h2 className="section-main-heading">Organization & Volunteer Experience</h2>
@@ -334,7 +317,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* ================= SECTION 6: EDUCATION & CERTIFICATION ================= */}
       <section id="education" className="section-about-cream" style={{ backgroundColor: '#ffffff' }}>
         <div className="section-inner-wide">
           <h2 className="section-main-heading" style={{ textAlign: 'center' }}>Education & Certification</h2>
@@ -350,17 +332,14 @@ export default function App() {
         </div>
       </section>
 
-      {/* ================= SECTION 7: FOOTER & CONTACT (RINGKAS) ================= */}
       <footer id="contact" className="site-compact-footer">
         <div className="footer-top-grid">
-          {/* Kolom Profil Singkat */}
           <div className="footer-brand-block">
             <h3 className="footer-name">{profile.name}</h3>
             <p className="footer-bio">Informatics Student • Universitas Jember</p>
             <span className="footer-location">📍 {profile.location}</span>
           </div>
 
-          {/* Kolom Informasi Kontak Langsung */}
           <div className="footer-contact-links">
             <a href={`mailto:${profile.email}`} className="footer-chip">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
